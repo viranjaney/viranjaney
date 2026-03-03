@@ -53,6 +53,7 @@ I enjoy working at the intersection of **data engineering, analytics enablement,
 
 ## 📜 Certifications
 
+- 🏅 Databricks Certified: **Databricks Data Engineer Associate**
 - 🏅 Microsoft Certified: **Fabric Data Engineer Associate (DP-700)**
 - 🏅 Microsoft Certified: **Power BI Data Analyst Associate (PL-300)**
 - 🏅 ThoughtSpot Certified: **Professional, Data Expert, Cloud Architect**
