@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Viranjaney Gudaganavar
 
-📍 Dublin, Ireland  
-📧 viranjaneyg@gmail.com  
+📍 Bangalore, India  
+📧 viranjaney@gmail.com  
 🔗 [LinkedIn](https://www.linkedin.com/in/viranjaney) | 🌐 [Portfolio Website](https://viranjaney.framer.website/)  
 
 ---
